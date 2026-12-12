@@ -1,0 +1,1064 @@
+agency_id,route_color,route_id,route_long_name,route_short_name,route_text_color,route_type
+1,ff0000,10073,Portal Suba,C25,ffffff,3
+1,ff0000,10074,Portal 20 de Julio,L25,ffffff,3
+1,ff0000,10075,Portal Norte,B10,ffffff,3
+1,ff0000,10076,Portal 80,D10,ffffff,3
+1,ff0000,10082,Banderas,F23,ffffff,3
+1,ff0000,11272,Calle 161,B50,ffffff,3
+1,ff0000,11453,Aguas,J70,ffffff,3
+1,ff0000,11724,Museo Nacional,M51,ffffff,3
+1,ff0000,11725,PORTAL AMÉRICAS,F51,ffffff,3
+1,ff0000,11730,Portal Suba,102,ffffff,3
+1,ff0000,11747,Héroes,4,ffffff,3
+1,ff0000,11853,Portal Sur,4,ffffff,3
+1,ff0000,11907,PORTAL SUR,G30,ffffff,3
+1,ff0000,11908,PORTAL SUBA,C30,ffffff,3
+1,ff0000,11919,Portal Américas,101,ffffff,3
+1,ff0000,11921,P. ElDorado,104,ffffff,3
+1,ff0000,11922,Portal Norte,105,ffffff,3
+1,ff0000,11932,P. Suba,C50,ffffff,3
+1,ff0000,12070,Aguas,J23,ffffff,3
+1,ff0000,12576,Universidades,J74,ffffff,3
+1,ff0000,12639,Av. Jiménez,5,ffffff,3
+1,ff0000,12818,Universidades,J24,ffffff,3
+1,ff0000,12819,Alcalá,B23,ffffff,3
+1,ff0000,12820,Portal Eldorado,K23,ffffff,3
+1,ff0000,12841,Portal Américas,5,ffffff,3
+1,ff0000,12931,Flores Temporal,A52,ffffff,3
+1,ff0000,12933,Portal Norte,B74,ffffff,3
+1,ff0000,13007,Terminal,B11,ffffff,3
+1,ff0000,13008,Portal Sur,G11,ffffff,3
+1,ff0000,13035,Portal 80,D55,ffffff,3
+1,ff0000,13036,Terminal,B55,ffffff,3
+1,ff0000,13172,Polo,A61,ffffff,3
+1,ff0000,13173,Tibanica,Z61,ffffff,3
+1,ff0000,13238,San Mateo,S45,ffffff,3
+1,ff0000,13239,Portal Sur,G45,ffffff,3
+1,ff0000,13240,San Mateo,S41,ffffff,3
+1,ff0000,13241,Bicentenario,L41,ffffff,3
+1,ff0000,13264,7 de Agosto,E42,ffffff,3
+1,ff0000,13265,San Mateo,S42,ffffff,3
+1,ff0000,13266,CAD,E48,ffffff,3
+1,ff0000,13267,San Mateo,S48,ffffff,3
+1,ff0000,13271,Terminal,B16,ffffff,3
+1,ff0000,13272,PElDorado,K16,ffffff,3
+1,ff0000,13276,P. ElDorado,K43,ffffff,3
+1,ff0000,13277,San Mateo,S43,ffffff,3
+1,ff0000,13278,San Mateo,S43,ffffff,3
+1,ff0000,13279,San Mateo,S43,ffffff,3
+1,ff0000,13305,Calle 72,6,ffffff,3
+1,ff0000,13306,Portal 80,6,ffffff,3
+1,ff0000,13307,Guatoque,8,ffffff,3
+1,ff0000,13308,Terminal,8,ffffff,3
+1,ff0000,13309,Calle 72,A60,ffffff,3
+1,ff0000,13310,Portal Américas,F60,ffffff,3
+1,ff0000,13313,P. 80,D24,ffffff,3
+1,ff0000,13314,Portal Sur,G52,ffffff,3
+1,ff0000,13476,P. Usme,H72,ffffff,3
+1,ff0000,13494,Portal Suba,C17,ffffff,3
+1,ff0000,13497,Portal 80,D20,ffffff,3
+1,ff0000,13498,Portal Usme,H20,ffffff,3
+1,ff0000,13503,Museo Nacional,M83,ffffff,3
+1,ff0000,13504,Portal Usme,H83,ffffff,3
+1,ff0000,13505,Universidades,J76,ffffff,3
+1,ff0000,13545,Portal Usme,H17,ffffff,3
+1,ff0000,13553,Portal Usme,H76,ffffff,3
+1,ff0000,13787,Museo Nacional,2,ffffff,3
+1,ff0000,13788,Portal 20 de Julio,2,ffffff,3
+1,ff0000,13790,Terminal,B18,ffffff,3
+1,ff0000,13791,PORTAL 20 DE JULIO,L18,ffffff,3
+1,ff0000,13792,PORTAL 20 DE JULIO,L18,ffffff,3
+1,ff0000,13815,Museo Nacional,M47,ffffff,3
+1,ff0000,13816,Portal Sur,G47,ffffff,3
+1,ff0000,13817,Portal 80,D22,ffffff,3
+1,ff0000,13818,Portal Sur,G22,ffffff,3
+1,ff0000,13819,Portal Sur,G53,ffffff,3
+1,ff0000,13820,P. ElDorado,K53,ffffff,3
+1,ff0000,13826,Corferias,3,ffffff,3
+1,ff0000,13828,Portal Tunal,3,ffffff,3
+1,ff0000,13829,PORTAL 80,D21,ffffff,3
+1,ff0000,13830,PORTAL TUNAL,H21,ffffff,3
+1,ff0000,13840,Toberín,B72,ffffff,3
+1,ff0000,14040,P. 20 DE JULIO,L10,ffffff,3
+1,ff0000,14041,P. ELDORADO,K10,ffffff,3
+1,ff0000,14042,Portal Eldorado,1,ffffff,3
+1,ff0000,14043,Universidades,1,ffffff,3
+1,ff0000,14044,Portal Eldorado,K54,ffffff,3
+1,ff0000,14045,Portal Usme,H54,ffffff,3
+1,ff0000,14046,Portal Eldorado,K54,ffffff,3
+1,ff0000,14047,Polo FINCOMERCIO,7,ffffff,3
+1,ff0000,14048,Portal suba,7,ffffff,3
+1,ff0000,14049,P. Américas,F19,ffffff,3
+1,ff0000,14050,P.SUBA,C19,ffffff,3
+1,ff0000,14051,UNIVERSIDADES,J73,ffffff,3
+1,ff0000,14052,P.SUBA,C73,ffffff,3
+1,ff0000,14053,Portal Suba,C15,ffffff,3
+1,ff0000,14054,Portal Tunal,H15,ffffff,3
+1,ff0000,14073,Portal Norte,B70,ffffff,3
+1,ff0000,14075,P. Norte,B12,ffffff,3
+1,ff0000,14076,G. Santander,G12,ffffff,3
+1,ff0000,14077,P. Sur,G12,ffffff,3
+1,ff0000,14078,P. Norte,B12,ffffff,3
+1,ff0000,14079,Portal Tunal,H27,ffffff,3
+1,ff0000,14080,Portal Norte,B27,ffffff,3
+1,ff0000,14081,P. TUNAL,H13,ffffff,3
+1,ff0000,14082,Portal Norte,B13,ffffff,3
+1,ff0000,14085,Portal Américas,F26,ffffff,3
+1,ff0000,14086,Alcalá,B26,ffffff,3
+1,ff0000,14087,Portal Norte,B28,ffffff,3
+1,ff0000,14088,Portal Américas,F28,ffffff,3
+1,ff0000,14089,P Norte,B46,ffffff,3
+1,ff0000,14090,San Mateo,S46,ffffff,3
+1,ff0000,14091,San Mateo,S46,ffffff,3
+1,ff0000,14092,Portal Norte,B75,ffffff,3
+1,ff0000,14093,P.USME,H75,ffffff,3
+1,ff0000,14094,P.USME,H75,ffffff,3
+1,ff0000,14095,P. Américas,F23,ffffff,3
+1,ff0000,14096,Aguas,J23,ffffff,3
+1,ff0000,14097,Portal Américas,F32,ffffff,3
+1,ff0000,14098,NQS Calle 75,E32,ffffff,3
+1,ff0000,14141,Portal 80,103,ffffff,3
+1,ff0000,14142,Caracas sur,106,ffffff,3
+1,ff0000,14143,Portal Sur,107,ffffff,3
+1,ff0000,14144,Portal 20 de julio,108,ffffff,3
+2,00ff00,10913,Kennedy Central ||  Banderas,8-1,ffffff,3
+2,00ff00,10915,Kennedy Central,8-1,ffffff,3
+2,00ff00,10923,Biblioteca Tintal ||    Banderas,8-5,ffffff,3
+2,00ff00,10947,Kennedy Hospital ||  Banderas,8-2,ffffff,3
+2,00ff00,10949,Banderas,8-2,ffffff,3
+2,00ff00,10950,Kennedy Hospital,8-2,ffffff,3
+2,00ff00,10979,Corabastos ||  Banderas,8-4,ffffff,3
+2,00ff00,10980,Banderas,8-4,ffffff,3
+2,00ff00,10991,Timiza ||  Banderas,8-6,ffffff,3
+2,00ff00,10992,Banderas,8-6,ffffff,3
+2,00ff00,10993,Timiza,8-6,ffffff,3
+2,00ff00,11016,Castilla ||  Banderas,8-3,ffffff,3
+2,00ff00,11018,Castilla ||  Banderas,8-3,ffffff,3
+2,00ff00,12282,Banderas,8-1,ffffff,3
+2,00ff00,12802,Castilla ||  Estación Banderas,8-3,ffffff,3
+2,00ff00,12810,Biblioteca Tintal ||  Estación Banderas,8-5,ffffff,3
+2,00ff00,12812,Biblioteca Tintal ||  Estación Banderas,8-5,ffffff,3
+2,00ff00,13095,Resurrección ||  Portal 20 de Julio,13-13,ffffff,3
+2,00ff00,13297,Juan Rey ||  Portal 20 de Julio,13-6,ffffff,3
+2,00ff00,13298,Tihuaque ||  Portal 20 de Julio,13-9,ffffff,3
+2,00ff00,13301,Libertadores ||  Portal 20 de Julio,13-12,ffffff,3
+2,00ff00,13302,Villa del Cerro ||  Portal 20 de Julio,13-10,ffffff,3
+2,00ff00,13303,Peninsula ||  Portal 20 de Julio,13-7,ffffff,3
+2,00ff00,13304,San Isidro ||  Portal 20 de Julio,L820,ffffff,3
+2,00ff00,13382,Engativá Centro ||  Portal Eldorado,16-2,ffffff,3
+2,00ff00,13383,Engativá Centro,16-2,ffffff,3
+2,00ff00,13384,Álamos ||  Portal Eldorado,16-3,ffffff,3
+2,00ff00,13385,Álamos,16-3,ffffff,3
+2,00ff00,13386,El Muelle ||  Portal Eldorado,16-4,ffffff,3
+2,00ff00,13387,El Muelle ||  202A05 Portal de Santa Inés,16-4,ffffff,3
+2,00ff00,13388,Tierra Grata ||  Portal Eldorado,16-1,ffffff,3
+2,00ff00,13389,Tierra Grata ||  201A05 Centro  Artesanal El Dorado,16-1,ffffff,3
+2,00ff00,13390,Aeropuerto,16-14,ffffff,3
+2,00ff00,13391,Aeropuerto,16-14,ffffff,3
+2,00ff00,13392,Aeropuerto ||  Portal Eldorado,16-14,ffffff,3
+2,00ff00,13404,La Faena ||  Portal Eldorado,16-6,ffffff,3
+2,00ff00,13405,La Faena ||  110A05 Br.Sabana del Dorado,16-6,ffffff,3
+2,00ff00,13416,Casablanca ||  Portal Américas,9-1,ffffff,3
+2,00ff00,13419,Portal Américas,9-1,ffffff,3
+2,00ff00,13420,Casablanca,9-1,ffffff,3
+2,00ff00,13426,Franja Seca ||  Portal Americas,9-11,ffffff,3
+2,00ff00,13427,Patio Bonito ||  Portal Américas,9-4,ffffff,3
+2,00ff00,13428,Portal Américas,9-4,ffffff,3
+2,00ff00,13429,Patio Bonito,9-4,ffffff,3
+2,00ff00,13430,Avenida Tintal ||  Portal Américas,9-5,ffffff,3
+2,00ff00,13431,Portal Américas,9-5,ffffff,3
+2,00ff00,13432,Porvenir ||  Portal Américas,9-8,ffffff,3
+2,00ff00,13433,Porvenir,9-8,ffffff,3
+2,00ff00,13434,Porvenir,9-8,ffffff,3
+2,00ff00,13435,Bosa Santafé ||  Portal Américas,9-9,ffffff,3
+2,00ff00,13436,Portal Américas,9-9,ffffff,3
+2,00ff00,13437,Bosa Santafé,9-9,ffffff,3
+2,00ff00,13438,Bosa Independencia ||  Portal Américas,9-7,ffffff,3
+2,00ff00,13439,Portal Américas,9-7,ffffff,3
+2,00ff00,13440,Bosa Independencia,9-7,ffffff,3
+2,00ff00,13441,Portal Américas,9-2,ffffff,3
+2,00ff00,13442,Metrovivienda ||  Portal Américas,9-2,ffffff,3
+2,00ff00,13443,Metrovivienda,9-2,ffffff,3
+2,00ff00,13523,Álamos ||  Portal 80,1-1,ffffff,3
+2,00ff00,13524,Garcés Navas ||  Portal 80,1-2,ffffff,3
+2,00ff00,13528,Avenida Bosa ||  Portal Sur,10-1,ffffff,3
+2,00ff00,13529,Villas de Granada ||  Portal 80,1-3,ffffff,3
+2,00ff00,13530,Portal Sur,10-1,ffffff,3
+2,00ff00,13531,Avenida Bosa,10-1,ffffff,3
+2,00ff00,13533,Cortijo ||  Portal 80,1-4,ffffff,3
+2,00ff00,13535,Colsubsidio ||  Portal 80,1-5,ffffff,3
+2,00ff00,13536,Bosa Centro ||  Portal Sur,10-2,ffffff,3
+2,00ff00,13538,Portal Sur,10-2,ffffff,3
+2,00ff00,13539,Bosa Centro,10-2,ffffff,3
+2,00ff00,13549,Casa Linda ||  Portal Tunal,6-1C,ffffff,3
+2,00ff00,13555,Alameda ||  Portal Sur,10-3C,ffffff,3
+2,00ff00,13556,Alameda,10-3C,ffffff,3
+2,00ff00,13558,Terminal Sur ||  Portal Sur,10-5,ffffff,3
+2,00ff00,13559,Terminal Sur Extensión ||  Portal Sur Extensión,10-5,ffffff,3
+2,00ff00,13560,Portal Sur,10-5,ffffff,3
+2,00ff00,13561,Portal Sur,CSM,ffffff,3
+2,00ff00,13562,San Mateo,CSM,ffffff,3
+2,00ff00,13563,Bosa La Libertad ||  Portal Americas,9-3,ffffff,3
+2,00ff00,13564,Villa Gloria ||  Portal Tunal,6-12,ffffff,3
+2,00ff00,13565,Portal Américas,9-3,ffffff,3
+2,00ff00,13566,Bosa La Libertad,9-3,ffffff,3
+2,00ff00,13567,Bolivia Oriental ||  Portal 80,1-6,ffffff,3
+2,00ff00,13568,Quirigua ||  Portal 80,1-7,ffffff,3
+2,00ff00,13569,Quirigua ||  Portal 80,1-7,ffffff,3
+2,00ff00,13570,Quirigua ||  Portal 80,1-7,ffffff,3
+2,00ff00,13571,Portal Tunal,6-12,ffffff,3
+2,00ff00,13572,Bosa La Libertad ||  Portal Sur,9-3,ffffff,3
+2,00ff00,13573,Portal Sur,9-3,ffffff,3
+2,00ff00,13574,Bosa La Libertad,9-3,ffffff,3
+2,00ff00,13575,Puente Guadua ||  Portal 80,1-8,ffffff,3
+2,00ff00,13576,Villas del Dorado ||  Portal 80,1-9,ffffff,3
+2,00ff00,13577,Bolivia Bochica II ||  Portal 80,1-10,ffffff,3
+2,00ff00,13578,Bolivia Bochica II,1-10,ffffff,3
+2,00ff00,13580,Villa Gloria,6-12,ffffff,3
+2,00ff00,13581,San Francisco ||  Portal Tunal,6-2,ffffff,3
+2,00ff00,13586,Paraíso ||  Portal Tunal,6-4,ffffff,3
+2,00ff00,13587,Paraíso ||  Portal Tunal,6-4,ffffff,3
+2,00ff00,13588,Paraíso ||  Portal Tunal,6-4,ffffff,3
+2,00ff00,13589,Paraíso,6-4,ffffff,3
+2,00ff00,13590,Paraíso,6-4,ffffff,3
+2,00ff00,13604,Juan José Rondón  ||  Portal Tunal,6-6,ffffff,3
+2,00ff00,13605,Juan José Rondón ||  Portal Tunal,6-6,ffffff,3
+2,00ff00,13641,San Joaquín,6-7,ffffff,3
+2,00ff00,13669,Candelaria ||  Portal Tunal,6-1,ffffff,3
+2,00ff00,13673,Arborizadora Alta ||  Portal Tunal,6-9,ffffff,3
+2,00ff00,13674,Arborizadora Alta ||  Portal Tunal,6-9,ffffff,3
+2,00ff00,13675,Arborizadora Alta ||  Portal Tunal,6-9,ffffff,3
+2,00ff00,13723,Olarte ||  Portal Sur,10-8,ffffff,3
+2,00ff00,13755,San Antonio ||  Portal Norte,2-3,ffffff,3
+2,00ff00,13756,San Antonio ||  Portal Norte,2-3,ffffff,3
+2,00ff00,13757,San Antonio,2-3,ffffff,3
+2,00ff00,13758,El Codito ||  Portal Norte,2-4,ffffff,3
+2,00ff00,13759,El Codito,2-4,ffffff,3
+2,00ff00,13760,San Cristóbal Norte ||  Portal Norte,2-5,ffffff,3
+2,00ff00,13761,Portal Norte,2-5,ffffff,3
+2,00ff00,13762,Expreso Oriental CL 170 ||  Portal Norte,2-8,ffffff,3
+2,00ff00,13763,Verbenal ||  Portal Norte,2-10,ffffff,3
+2,00ff00,13764,Verbenal ||  Verbenal,2-10,ffffff,3
+2,00ff00,13766,Mirandela ||  Portal Norte,2-1,ffffff,3
+2,00ff00,13767,Mirandela,2-1,ffffff,3
+2,00ff00,13768,San José ||  Portal Norte,2-7,ffffff,3
+2,00ff00,13769,San José ||  Portal Norte Ciclovía,2-7,ffffff,3
+2,00ff00,13770,Portal Norte,2-7,ffffff,3
+2,00ff00,13771,San José,2-7,ffffff,3
+2,00ff00,13772,Andalucía ||  Portal Norte,2-11,ffffff,3
+2,00ff00,13773,Jardines ||  Portal Norte,2-2,ffffff,3
+2,00ff00,13774,Jardines,2-2,ffffff,3
+2,00ff00,13775,Guaymaral ||  Portal Norte,B924,ffffff,3
+2,00ff00,13938,Metrovivienda ||  Portal Américas,9-2,ffffff,3
+2,00ff00,13957,Bosa Independencia ||  Portal Américas,9-7,ffffff,3
+2,00ff00,13964,Portal Américas,9-7,ffffff,3
+2,00ff00,13965,Bosa Independencia,9-7,ffffff,3
+2,00ff00,13993,Vista Hermosa ||  Portal Tunal,6-8,ffffff,3
+2,00ff00,13998,Vista Hermosa ||  Portal Tunal,6-8,ffffff,3
+2,00ff00,13999,Portal Tunal,6-8,ffffff,3
+2,00ff00,14000,Vista Hermosa ||  Portal Tunal,6-8,ffffff,3
+2,00ff00,14055,San Joaquín ||  Portal Tunal,6-7,ffffff,3
+2,00ff00,14056,San Joaquín ||  Portal Tunal,6-7,ffffff,3
+2,00ff00,14057,Portal Tunal,6-7,ffffff,3
+2,00ff00,14106,Arabia ||  Portal Tunal,6-5C,ffffff,3
+2,00ff00,14107,Portal Tunal,6-5C,ffffff,3
+2,00ff00,14108,Arabia,6-5C,ffffff,3
+2,00ff00,14122,Tesoro ||  Portal Tunal,6-5,ffffff,3
+2,00ff00,14123,Estrella del Sur ||  Portal Tunal,6-5,ffffff,3
+2,00ff00,14124,Arabia ||  Arabia,6-5,ffffff,3
+2,00ff00,14126,Arabia,6-5,ffffff,3
+2,00ff00,14127,Portal Tunal,6-5,ffffff,3
+2,00ff00,14165,Corabastos,8-4,ffffff,3
+2,00ff00,14189,Roma ||  Portal Amércias,9-10,ffffff,3
+2,00ff00,14190,Roma ||  Portal Amércias Ciclovía,9-10,ffffff,3
+2,00ff00,14191,Portal Américas,9-10,ffffff,3
+2,00ff00,14192,Roma,9-10,ffffff,3
+3,0000ff,10004,H710 El Progreso  || H710 Portal Usme,HH710,ffffff,3
+3,0000ff,10005,H710 El Progreso,HH710,ffffff,3
+3,0000ff,10175,El Recodo,K305,ffffff,3
+3,0000ff,10182,A153 Centro || C153 Suba La Gaitana,CA153,ffffff,3
+3,0000ff,10183,A153 Centro || C153 Suba La Gaitana Ciclovía,CA153,ffffff,3
+3,0000ff,10224,El Refugio,K707,ffffff,3
+3,0000ff,10227,El Uval,H704,ffffff,3
+3,0000ff,10235,El Uval,H707,ffffff,3
+3,0000ff,10245,B144 Clínica El Bosque || C144 Bilbao,CB144,ffffff,3
+3,0000ff,10248,B138 Cedritos || C138 Bilbao,CB138,ffffff,3
+3,0000ff,10267,Portal Sur ||  Potosí,T04,ffffff,3
+3,0000ff,10271,Suba Nogales,C154,ffffff,3
+3,0000ff,10299,H632 Villa Gloria || H632 General Santander,HH632,ffffff,3
+3,0000ff,10331,Bochica ||  Estación Molinos,4-1,ffffff,3
+3,0000ff,10363,Molinos ||  Estación Molinos,4-3,ffffff,3
+3,0000ff,10376,Centro Comercial Tunal,H317,ffffff,3
+3,0000ff,10377,Aeropuerto,K317,ffffff,3
+3,0000ff,10378,Uribe Uribe AM ||  Estación Calle 40 Sur AM,7-1,ffffff,3
+3,0000ff,10389,Est. Av. 1 de Mayo,L328,ffffff,3
+3,0000ff,10398,Colina ||  Est. Alcalá,19-2,ffffff,3
+3,0000ff,10400,Cantalejo ||  Est Toberín,19-12,ffffff,3
+3,0000ff,10405,Calle 129 ||  Est. Prado,19-10,ffffff,3
+3,0000ff,10407,Calle 167 ||  Est. Toberín,T52,ffffff,3
+3,0000ff,10416,Portal Norte ||  Portal Suba,T55,ffffff,3
+3,0000ff,10422,Canodromo ||  Estación Prado,19-11,ffffff,3
+3,0000ff,10429,Portal Suba ||  Tuna Alta,T08,ffffff,3
+3,0000ff,10442,Bellaflor ||  Paraíso,10-11,ffffff,3
+3,0000ff,10449,C146 Est. 21 Ángeles || C146 Casablanca Norte,CC146,ffffff,3
+3,0000ff,10454,C160 Est. La Campiña || C160 Orquídeas,CC160,ffffff,3
+3,0000ff,10466,D800 Villa Gladys || L800 Gaviotas,LD800,ffffff,3
+3,0000ff,10470,Corpas,C509,ffffff,3
+3,0000ff,10490,Portales del Norte ||  Est. Alcalá,T53,ffffff,3
+3,0000ff,10491,Portales del Norte ||  Est. Alcalá Ciclovía,T53,ffffff,3
+3,0000ff,10499,A117 Chapinero || C117 Villa Cindy,CA117,ffffff,3
+3,0000ff,10510,Mochuelo Bajo ||  Paraíso,10-12,ffffff,3
+3,0000ff,10525,B100 Est. Alcalá || C100 Casablanca Norte,CB100,ffffff,3
+3,0000ff,10529,Horacio Orjuela ||  Estación Av. 1 de Mayo,15-3,ffffff,3
+3,0000ff,10533,D204 Portal Calle 80 || D204 Gran Granada,DD204,ffffff,3
+3,0000ff,10555,Sidel ||  Portal 20 de julio,L819,ffffff,3
+3,0000ff,10564,Lomas ||  Unir,271,ffffff,3
+3,0000ff,10571,Portal Usme ||  Puerta al Llano,TC30,ffffff,3
+3,0000ff,10575,Mundo Aventura ||  Est. Av. Americas  Av. Boyacá,8-10,ffffff,3
+3,0000ff,10581,El Recreo,G156,ffffff,3
+3,0000ff,10583,Porciúncula ||  Casablanca Norte,E61,ffffff,3
+3,0000ff,10584,Porciúncula ||  Calle 100 Ciclovía,E61,ffffff,3
+3,0000ff,10593,L822 Sidel || L822 Estacion  Av. 1 de Mayo,LL822,ffffff,3
+3,0000ff,10594,Zona Franca ||  Arabia,P39,ffffff,3
+3,0000ff,10595,L822 Sidel || L822 Estacion  Av. 1 de Mayo,LL822,ffffff,3
+3,0000ff,10609,K211 Salitre El Greco || D211 Gran Granada,DK211,ffffff,3
+3,0000ff,10611,L716 Est. Av. 1 de Mayo  || H716 Molinos II,HL716,ffffff,3
+3,0000ff,10615,Porvenir,P7,ffffff,3
+3,0000ff,10624,Altamira ||  Portal 20 de Julio,13-8,ffffff,3
+3,0000ff,10629,Fontibón Brisas,K810,ffffff,3
+3,0000ff,10630,Gaviotas,L810,ffffff,3
+3,0000ff,10631,L807 San Blas || G807 Bosa Carbonell,LG807,ffffff,3
+3,0000ff,10632,Porciúncula ||  Fontibón San Pablo,12,ffffff,3
+3,0000ff,10633,K206 Gobernación || D206 Bachué,DK206,ffffff,3
+3,0000ff,10650,Montebello ||  Est. Av. 1 de Mayo,T27,ffffff,3
+3,0000ff,10651,Montebello ||  Est. Av. 1 de Mayo Festivo,T27,ffffff,3
+3,0000ff,10653,Ramajal ||  Est. Av. 1 de Mayo,15-4,ffffff,3
+3,0000ff,10657,G525 Bosa Estación || G525 Porvenir,GG525,ffffff,3
+3,0000ff,10659,K542 Est. Modelia || G542 Metrovivienda,GK542,ffffff,3
+3,0000ff,10660,A215 Germania || D215 Bachué,DA215,ffffff,3
+3,0000ff,10664,F511 Portal Américas || G511 Porvenir,GF511,ffffff,3
+3,0000ff,10666,Marly ||  Bachué,193B,ffffff,3
+3,0000ff,10671,A600 Chapinero || H600 Jerusalén,HA600,ffffff,3
+3,0000ff,10673,A215 Germania || D215 Bachué Ciclovía,DA215,ffffff,3
+3,0000ff,10684,Florida ||  Est. Granja KR 77,5-4,ffffff,3
+3,0000ff,10687,Marly ||  Bachué Ciclovía,193B,ffffff,3
+3,0000ff,10690,Chapinero ||  Bachué,59B,ffffff,3
+3,0000ff,10699,Providencia Alta ||  Estación Av. 1 de Mayo,13-2,ffffff,3
+3,0000ff,10704,Diana Turbay ||  Estación Av. 1  de Mayo,13-4,ffffff,3
+3,0000ff,10713,Favidi ||  Estación Banderas,F423,ffffff,3
+3,0000ff,10714,Favidi ||  Estación Banderas,F424,ffffff,3
+3,0000ff,10715,Palermo Sur ||  Estación Av. 1 de Mayo,13-5,ffffff,3
+3,0000ff,10719,Est. Calle 100 ||  Corpas,T795,ffffff,3
+3,0000ff,10725,AK 7 AC 170 ||  Portal Norte,TC10,ffffff,3
+3,0000ff,10742,AK 7 AC 134 ||  Est. Alcalá,19-1,ffffff,3
+3,0000ff,10744,Chicó Norte ||  Estación CL 100,19-3,ffffff,3
+3,0000ff,10745,A203 Chicó Norte || D203 Bachué,DA203,ffffff,3
+3,0000ff,10748,La Cabrera ||  Estación CL 85,19-8,ffffff,3
+3,0000ff,10750,Barancas Norte ||  Est. Calle 161,19-9,ffffff,3
+3,0000ff,10755,Cedritos ||  Estación CL 142,19-6,ffffff,3
+3,0000ff,10765,San Blas ||  Bosa San José,P24,ffffff,3
+3,0000ff,10769,Estación Pepe Sierra ||  Santa Ana,B908,ffffff,3
+3,0000ff,10792,C917 Santa Cecilla || B917 Terminal Norte,BC917,ffffff,3
+3,0000ff,10803,B130 Cardio Infantil || C130 Suba Berlín,CB130,ffffff,3
+3,0000ff,10823,Suba Rincón ||  Est. Granja KR 77,5-1,ffffff,3
+3,0000ff,10831,Est. Av. 1 de Mayo,N16,ffffff,3
+3,0000ff,10836,C110 Portal Suba || C110 Chorrillos,CC110,ffffff,3
+3,0000ff,10837,Av. Carrera 91 ||  Est. Granja KR 77,5-2,ffffff,3
+3,0000ff,10839,Serena Cerezos ||  Est. Granja KR 77,5-3,ffffff,3
+3,0000ff,10843,Santo Domingo ||  Bachué,621,ffffff,3
+3,0000ff,10847,Santo Domingo ||  Bachué Ciclovía,621,ffffff,3
+3,0000ff,10849,C925 Niza Calle 127 || B925 Est. Mazurén,BC925,ffffff,3
+3,0000ff,10861,C159 Suba Pueblo || C159 Villa Cindy,CC159,ffffff,3
+3,0000ff,11050,F425 Timiza || F425 Est. Banderas,FF425,ffffff,3
+3,0000ff,11076,K102 Salitre El Greco || C102 Suba Fontanar,CK102,ffffff,3
+3,0000ff,11081,Chicó ||  Aeropuerto,P500,ffffff,3
+3,0000ff,11091,Potosí ||  Portal Tunal,H625,ffffff,3
+3,0000ff,11093,Tunal ||  Est. Calle 40 Sur,7-2,ffffff,3
+3,0000ff,11101,Sierra Morena ||  Portal Tunal,6-3,ffffff,3
+3,0000ff,11102,El Uval,330,ffffff,3
+3,0000ff,11122,Canadá Güira,L517,ffffff,3
+3,0000ff,11136,Fatima,12-1,ffffff,3
+3,0000ff,11150,Lijacá,B419,ffffff,3
+3,0000ff,11151,Calandaima,F419,ffffff,3
+3,0000ff,11152,Lijacá Ciclovía,B419,ffffff,3
+3,0000ff,11153,Calandaima Ciclovía,F419,ffffff,3
+3,0000ff,11181,Centro ||  Zona Industrial Álamos,359,ffffff,3
+3,0000ff,11192,Mochuelo Bajo ||  San Carlos,6-18,ffffff,3
+3,0000ff,11193,Santa Bárbara ||  San Carlos,6-18,ffffff,3
+3,0000ff,11208,Bosa San Jose,G311,ffffff,3
+3,0000ff,11209,Puente Grande,K311,ffffff,3
+3,0000ff,11248,Ciudad Alsacia,F333,ffffff,3
+3,0000ff,11386,A003 Marly || A003 Est. Universidad Nacional,AA003,ffffff,3
+3,0000ff,11388,Uribe Uribe PM ||   Estación Calle 40 Sur PM,7-1,ffffff,3
+3,0000ff,11419,A124 Germania || C124 Bilbao Ciclovía,CA124,ffffff,3
+3,0000ff,11470,Estación Calle 127 ||  Estación Calle 127,B920,ffffff,3
+3,0000ff,11471,Torca  ||  Tibabita,18-14,ffffff,3
+3,0000ff,11485,Terminal Norte,291,ffffff,3
+3,0000ff,11517,El Verjón ||  Est. Bicentenario,14-6,ffffff,3
+3,0000ff,11540,A805 7 De Agosto || L805 Juan Rey Ciclovía,LA805,ffffff,3
+3,0000ff,11542,A805 7 De Agosto || L805 Juan Rey,LA805,ffffff,3
+3,0000ff,11668,La Felicidad,K301,ffffff,3
+3,0000ff,11675,B118 San Cristóbal Norte || C118 Suba Berlín,CB118,ffffff,3
+3,0000ff,11705,A725 Las Nieves || H725 El Tuno,HA725,ffffff,3
+3,0000ff,11728,Puente Aranda,F154,ffffff,3
+3,0000ff,11764,Puerta de Teja,K328,ffffff,3
+3,0000ff,11765,B326 Unicentro  || K326 Puerta de Teja,KB326,ffffff,3
+3,0000ff,11824,A702 El Guavio || H702 El Uval,HA702,ffffff,3
+3,0000ff,11825,Terminal Salitre,K700,ffffff,3
+3,0000ff,11826,Bellavista,H700,ffffff,3
+3,0000ff,11827,San Diego,A706,ffffff,3
+3,0000ff,11828,El Uval,H706,ffffff,3
+3,0000ff,11829,A708 Chicó Norte || H708 Antonio J. de Sucre,HA708,ffffff,3
+3,0000ff,11836,Terminal Salitre,K721,ffffff,3
+3,0000ff,11837,El Tuno,H721,ffffff,3
+3,0000ff,11849,B145 San Cristóbal Norte || C145 Bilbao,CB145,ffffff,3
+3,0000ff,11884,G543 Timiza || H543 Est. General Santander,GH543,ffffff,3
+3,0000ff,11887,Est. General Santander,H543,ffffff,3
+3,0000ff,11888,G543 Timiza || H543 Est. General Santander Ciclovía,GH543,ffffff,3
+3,0000ff,11955,B995 Calle 134 || D995 Movistar Arena,BD995,ffffff,3
+3,0000ff,11956,B995 Calle 134 || D995 Movistar Arena,BD995,ffffff,3
+3,0000ff,11967,A720 7 de Agosto || H720 Ciudadela Usme Ciclovía,HA720,ffffff,3
+3,0000ff,11968,Ciudadela Usme,H720,ffffff,3
+3,0000ff,11969,Ciudadela Usme,H720,ffffff,3
+3,0000ff,11998,A720 7 de Agosto || H720 Ciudadela Usme,HA720,ffffff,3
+3,0000ff,11999,7 de Agosto,A720,ffffff,3
+3,0000ff,12000,7 de Agosto,A720,ffffff,3
+3,0000ff,12061,A334 Porciuncula || K334 Fontibon Versalles,KA334,ffffff,3
+3,0000ff,12071,A334 Porciuncula || K334 Fontibon Versalles Ciclovía,KA334,ffffff,3
+3,0000ff,12083,B609 Unicentro || H609 Arborizadora Alta,HB609,ffffff,3
+3,0000ff,12084,C913 Veramonte || B913 Est. Mazurén,CB913,ffffff,3
+3,0000ff,12085,A332 La Porciúncula || K332 El Recodo,KA332,ffffff,3
+3,0000ff,12086,A332 La Porciúncula || K332 El Recodo Ciclovía,KA332,ffffff,3
+3,0000ff,12087,B609 Unicentro || H609 Arborizadora Alta Ciclovía,HB609,ffffff,3
+3,0000ff,12088,La Porciúncula,A332,ffffff,3
+3,0000ff,12100,A001 El Paraíso || A001 Bosque Calderón,AA001,ffffff,3
+3,0000ff,12121,Ingles ||  Est. Calle 40 Sur,7-3,ffffff,3
+3,0000ff,12130,A117 Chapinero || C117 Villa Cindy Ciclovía,CA117,ffffff,3
+3,0000ff,12152,A129 Germania || C129 Bilbao Ciclovía,CA129,ffffff,3
+3,0000ff,12162,A124 Germania  || C124 Bilbao,CA124,ffffff,3
+3,0000ff,12163,A124 Germania || C124 Bilbao Ciclovía,CA124,ffffff,3
+3,0000ff,12164,A124 Germania || C124 Bilbao Ciclovía,CA124,ffffff,3
+3,0000ff,12166,Est. Av. 1 de Mayo,L149,ffffff,3
+3,0000ff,12170,Puente Grande,K315,ffffff,3
+3,0000ff,12175,Polo,A605,ffffff,3
+3,0000ff,12176,Arborizadora Alta,H605,ffffff,3
+3,0000ff,12179,Est. Mazurén,B913,ffffff,3
+3,0000ff,12180,Veramonte,C913,ffffff,3
+3,0000ff,12185,F019 AC3/AK68 || A019 AC3/Comuneros,AF019,ffffff,3
+3,0000ff,12187,El Recodo,K302,ffffff,3
+3,0000ff,12196,A537 Palermo || G537 Villa del Río,GA537,ffffff,3
+3,0000ff,12198,A537 Palermo || G537 Villa del Río Ciclovía,GA537,ffffff,3
+3,0000ff,12200,H521 Usme-Chiguaza || G521 San Bernardino,GH521,ffffff,3
+3,0000ff,12207,Potreritos,G517,ffffff,3
+3,0000ff,12215,Bicentenario ||  Bosa San José,580,ffffff,3
+3,0000ff,12227,A535 Germania || G535 Bosa San José,GA535,ffffff,3
+3,0000ff,12228,A501 Germania || G501 Bosa San José,GA501,ffffff,3
+3,0000ff,12237,Marly ||  Catalina,T40,ffffff,3
+3,0000ff,12238,Marly ||  Catalina Ciclovía,T40,ffffff,3
+3,0000ff,12250,Diana Turbay ||  Estacion Molinos,4-2,ffffff,3
+3,0000ff,12263,H711 Portal Usme || H711 Los Soches,HH711,ffffff,3
+3,0000ff,12268,H639 Villa Mayor || H639 Arborizadora Alta,HH639,ffffff,3
+3,0000ff,12269,Zarazota,60,ffffff,3
+3,0000ff,12270,Bachué,60,ffffff,3
+3,0000ff,12321,D630 Morato || H630 Arborizadora Alta,HD630,ffffff,3
+3,0000ff,12331,B909 Mazurén || D909 Villas de Granada,BD909,ffffff,3
+3,0000ff,12332,B909 Mazurén || D909 Villas de Granada Ciclovía,BD909,ffffff,3
+3,0000ff,12339,El Uval Ciclovía,H704,ffffff,3
+3,0000ff,12368,Sidel,L819,ffffff,3
+3,0000ff,12369,Terminal Salitre Ciclovía,K700,ffffff,3
+3,0000ff,12370,San Luis ||  Porciúncula,T06,ffffff,3
+3,0000ff,12371,San Luis ||  Porciúncula Ciclovía,T06,ffffff,3
+3,0000ff,12372,San Luis ||  Porciúncula,T06,ffffff,3
+3,0000ff,12374,H216 Villa Mayor || D216 La Florida,DH216,ffffff,3
+3,0000ff,12391,Unicentro,B303,ffffff,3
+3,0000ff,12392,Recodo Fontibon,K303,ffffff,3
+3,0000ff,12393,Unicentro Ciclovía,B303,ffffff,3
+3,0000ff,12394,Recodo Fontibon Ciclovía,K303,ffffff,3
+3,0000ff,12400,B309 Lijacá || K309 San Pablo,KB309,ffffff,3
+3,0000ff,12401,B309 Lijacá || K309 San Pablo Ciclovía,KB309,ffffff,3
+3,0000ff,12402,Tierra Buena,F404,ffffff,3
+3,0000ff,12403,Calle 170,C404,ffffff,3
+3,0000ff,12436,F333 Ciudad  Alsacia || K333 Est. Av. Rojas,KF333,ffffff,3
+3,0000ff,12437,Est. Av. Rojas,K333,ffffff,3
+3,0000ff,12443,K629 Fontibón Centro || H629 Arborizadora Alta,HK629,ffffff,3
+3,0000ff,12460,Bilbao,C149,ffffff,3
+3,0000ff,12461,Germania,A704,ffffff,3
+3,0000ff,12475,Est. Av. Chile ||  Fontibón San Pablo,12,ffffff,3
+3,0000ff,12476,Calle 53 ||  Zona Industrial Álamos,359,ffffff,3
+3,0000ff,12477,Calle 53 ||  Zona Industrial Álamos Ciclovía,359,ffffff,3
+3,0000ff,12481,A002 San Luis || A002 El Campín,AA002,ffffff,3
+3,0000ff,12482,A002 San Luis || A002 El Campín Ciclovía,AA002,ffffff,3
+3,0000ff,12483,A002 San Luis || A002 El Campín,AA002,ffffff,3
+3,0000ff,12484,Lomitas ||  Est. Calle 187,B927,ffffff,3
+3,0000ff,12494,20 de Julio ||  Verbenal Sur,624,ffffff,3
+3,0000ff,12496,Unicentro ||  Metrovivienda,191,ffffff,3
+3,0000ff,12498,Palermo Sur,T26,ffffff,3
+3,0000ff,12499,Country Club,T26,ffffff,3
+3,0000ff,12500,Palermo Sur  ||  Molinos,T26,ffffff,3
+3,0000ff,12502,Country Club Ciclovía,T26,ffffff,3
+3,0000ff,12503,A856 NQS/Comuneros  || L856 Tihuaque/Violetas,LA856,ffffff,3
+3,0000ff,12504,A856 NQS/Comuneros  || L856 Tihuaque/Violetas Ciclovía,LA856,ffffff,3
+3,0000ff,12505,Est. Comuneros,A018,ffffff,3
+3,0000ff,12506,H803 Sena NQS || L803 Gaviotas,LH803,ffffff,3
+3,0000ff,12507,H803 Sena NQS  || L803 Doña Liliana Festivo,LH803,ffffff,3
+3,0000ff,12508,H632 Villa Gloria || H632 General Santander Ciclovía,HH632,ffffff,3
+3,0000ff,12522,20 de Julio ||  Verbenal Sur Ciclovía,624,ffffff,3
+3,0000ff,12526,Tibabuyes,C134,ffffff,3
+3,0000ff,12528,Tibabuyes Ciclovía,C134,ffffff,3
+3,0000ff,12529,Porciúncula ||  Calle 100,E61,ffffff,3
+3,0000ff,12531,Mundo Aventura ||  Est. Av. Americas  Av. Boyacá,8-10,ffffff,3
+3,0000ff,12541,L422 Laches El Dorado || F422 Patio Bonito,FL422,ffffff,3
+3,0000ff,12543,Camelia ||  Gran Granada,669,ffffff,3
+3,0000ff,12544,Puente Aranda ||  Nueva Castilla,T48,ffffff,3
+3,0000ff,12550,H545 El Ensueño || G545 C.C. Villa del Río,GH545,ffffff,3
+3,0000ff,12556,L519 Los Laches || G519 Olarte,GL519,ffffff,3
+3,0000ff,12557,L815 Est. Av. 1 Mayo || L815 Villa del Cerro,LL815,ffffff,3
+3,0000ff,12571,Tibabuyes,C134,ffffff,3
+3,0000ff,12572,Tibabuyes,C134,ffffff,3
+3,0000ff,12580,Porciúncula ||  Bosa San José,91,ffffff,3
+3,0000ff,12581,Germania ||  Bosa San José,99,ffffff,3
+3,0000ff,12582,Porciúncula ||  Bosa San José Ciclovía,91,ffffff,3
+3,0000ff,12588,Porciúncula ||  Isla del Sol,56A,ffffff,3
+3,0000ff,12589,Porciúncula ||  Isla del Sol Ciclovía,56A,ffffff,3
+3,0000ff,12593,Germania ||  Roma,C1,ffffff,3
+3,0000ff,12594,Germania ||  Roma Ciclovía,C1,ffffff,3
+3,0000ff,12598,A600 San Diego || H600 Jerusalén,HA600,ffffff,3
+3,0000ff,12602,D607 Morato || H607 Arborizadora Alta,HD607,ffffff,3
+3,0000ff,12603,F615 Estación Biblioteca Tintal || H615 Arborizadora Alta,HF615,ffffff,3
+3,0000ff,12623,Est. Venecia ||  Boitá,G528,ffffff,3
+3,0000ff,12633,H737 Portal Usme || H737 Bolonia,HH737,ffffff,3
+3,0000ff,12653,Portal Suba,T55,ffffff,3
+3,0000ff,12660,Pq. Central Bavaria,A134,ffffff,3
+3,0000ff,12661,Pq. Central Bavaria Ciclovía,A134,ffffff,3
+3,0000ff,12662,A164 Porciuncula || C164 Suba Tibabuyes,CA164,ffffff,3
+3,0000ff,12663,B165 Unicentro || C165 Suba Rincon,CB165,ffffff,3
+3,0000ff,12664,B165 Unicentro || C165 Suba Rincon,CB165,ffffff,3
+3,0000ff,12665,Unicentro,B165,ffffff,3
+3,0000ff,12666,Unicentro,B165,ffffff,3
+3,0000ff,12667,B165 Unicentro || C165 Suba Rincon,CB165,ffffff,3
+3,0000ff,12668,B165 Unicentro || C165 Suba Rincon,CB165,ffffff,3
+3,0000ff,12673,Tierra Buena,291,ffffff,3
+3,0000ff,12680,G546 La Marlene || F546 Portal Américas,GF546,ffffff,3
+3,0000ff,12681,Portal Américas,F546,ffffff,3
+3,0000ff,12682,La Marlene,G546,ffffff,3
+3,0000ff,12683,H645 Portal Sur || H645 Arborizadora Alta,HH645,ffffff,3
+3,0000ff,12684,A410 Chicó Norte || F410 Tierra Buena,FA410,ffffff,3
+3,0000ff,12685,A410 Chicó Norte || F410 Tierra Buena Ciclovía,FA410,ffffff,3
+3,0000ff,12689,Aeropuerto ||  Bosa San José,927,ffffff,3
+3,0000ff,12694,A518 Estación Héroes || G518 San Bernardino Potreritos,GA518,ffffff,3
+3,0000ff,12698,Tihuaque ||  Patio Bonito,T30B,ffffff,3
+3,0000ff,12714,Cantabria ||  Estación Calle 146,19-7,ffffff,3
+3,0000ff,12718,A532 Chapinero Central || G532 Metrovivienda Ciclovía,GA532,ffffff,3
+3,0000ff,12730,A213 Galerías || D213 Villa Teresita,DA213,ffffff,3
+3,0000ff,12731,A213 Galerías || D213 Villa Teresita Ciclovía,DA213,ffffff,3
+3,0000ff,12738,Engativá Centro,SE14,ffffff,3
+3,0000ff,12739,Diana Turbay,SE14,ffffff,3
+3,0000ff,12741,Germania ||  Engativá,SE10,ffffff,3
+3,0000ff,12742,Germania ||  Engativá Ciclovía,SE10,ffffff,3
+3,0000ff,12743,F409 Est. Banderas || F409 Tierra Buena,FF409,ffffff,3
+3,0000ff,12744,D212 Portal Calle 80 || D212 Engativá Centro,DD212,ffffff,3
+3,0000ff,12745,F402 Est. Banderas || F402 Palmitas,FF402,ffffff,3
+3,0000ff,12746,A218 Centro || D218 Engativá Centro,DA218,ffffff,3
+3,0000ff,12748,L533 Doña Liliana || G533 Metrovivienda,GL533,ffffff,3
+3,0000ff,12749,Centro Internacional ||  Engativá,142,ffffff,3
+3,0000ff,12750,A218 Centro || D218 Engativá Centro Ciclovía,DA218,ffffff,3
+3,0000ff,12756,Engativá ||  Unicentro,C25,ffffff,3
+3,0000ff,12757,Engativá ||  Unicentro Ciclovía,C25,ffffff,3
+3,0000ff,12765,Estación Av. 1 de Mayo,13-2,ffffff,3
+3,0000ff,12766,Estación Av. 1 de Mayo,13-4,ffffff,3
+3,0000ff,12767,Estación Av. 1 de Mayo,13-5,ffffff,3
+3,0000ff,12774,Canada Güira ||  Engativá,740,ffffff,3
+3,0000ff,12777,Providencia Alta,C101,ffffff,3
+3,0000ff,12778,Sabana del Dorado,C101,ffffff,3
+3,0000ff,12779,Sabana del Dorado,806,ffffff,3
+3,0000ff,12780,Providencia Alta,806,ffffff,3
+3,0000ff,12783,Lourdes ||  Engativá,E25,ffffff,3
+3,0000ff,12784,Lourdes ||  Engativá Ciclovía,E25,ffffff,3
+3,0000ff,12785,Engativá,539,ffffff,3
+3,0000ff,12786,El Uval,539,ffffff,3
+3,0000ff,12789,Engativá,577,ffffff,3
+3,0000ff,12797,La Estrellita,330,ffffff,3
+3,0000ff,12800,H116 San Carlos || C116 Fontanar del Río,CH116,ffffff,3
+3,0000ff,12801,Favidi ||  Estación Banderas,F423,ffffff,3
+3,0000ff,12803,Chapinero ||  Bosa San Diego,C15,ffffff,3
+3,0000ff,12834,L602 Los Laches || H602 Galicia,HL602,ffffff,3
+3,0000ff,12844,Teusaquillo ||  Mochuelo Bajo,796A,ffffff,3
+3,0000ff,12845,A018 Est. Comuneros || G018 Centro Mayor,AG018,ffffff,3
+3,0000ff,12852,H209 Galicia || D209 Villa Teresita,DH209,ffffff,3
+3,0000ff,12856,L307 La Castaña || K307 El Recodo,KL307,ffffff,3
+3,0000ff,12869,Libertadores ||  San Bernardino Potreritos,117,ffffff,3
+3,0000ff,12870,Pontevedra ||  San Bernardino,607A,ffffff,3
+3,0000ff,12884,A620 San Diego || H620 La Estancia,HA620,ffffff,3
+3,0000ff,12889,Gaviotas,L155,ffffff,3
+3,0000ff,12890,Suba Gaitana,C155,ffffff,3
+3,0000ff,12894,A809 Marly || L809 Santa Rita Sur Oriental,LA809,ffffff,3
+3,0000ff,12895,A809 Marly || L809 Santa Rita Sur Oriental Ciclovía,LA809,ffffff,3
+3,0000ff,12896,G816 Villa del Río || L816 Doña Liliana,LG816,ffffff,3
+3,0000ff,12908,Centro,A302,ffffff,3
+3,0000ff,12909,Centro,A302,ffffff,3
+3,0000ff,12937,Estación Bicentenario ||  Las Cruces,14-1,ffffff,3
+3,0000ff,12940,La María ||  Bicentenario,15-5,ffffff,3
+3,0000ff,12941,La María ||  Bicentenario Ciclovía,15-5,ffffff,3
+3,0000ff,12942,El Recodo,K302,ffffff,3
+3,0000ff,12943,A324 La Perseverancia || K324 Fontibon Brisas,KA324,ffffff,3
+3,0000ff,12944,San Martín de Loba,L329,ffffff,3
+3,0000ff,12946,San Martín de Loba Ciclovía,L329,ffffff,3
+3,0000ff,12947,Fontibon Brisas Ciclovía,K329,ffffff,3
+3,0000ff,12954,El Codito,B314,ffffff,3
+3,0000ff,12955,Fontibón Brisas,K314,ffffff,3
+3,0000ff,12956,El Uval,H318,ffffff,3
+3,0000ff,12957,Fontibón Brisas,K318,ffffff,3
+3,0000ff,12958,El Dorado Laches,L325,ffffff,3
+3,0000ff,12959,Fontibón Brisas,K325,ffffff,3
+3,0000ff,12962,Fontibón Brisas,K331,ffffff,3
+3,0000ff,12963,Calle 222,B902,ffffff,3
+3,0000ff,12966,Calle 197,B902,ffffff,3
+3,0000ff,12977,Colina-Calle 153 ||  Bosa San José,E16A,ffffff,3
+3,0000ff,12979,H622 La Fiscala || H622 Rincón De Venecia,HH622,ffffff,3
+3,0000ff,12982,Chapinero ||  Bosa San Diego Ciclovía,C15,ffffff,3
+3,0000ff,12995,A520 Est.Las Nieves || G520 Bosa San Diego,GA520,ffffff,3
+3,0000ff,12996,A520 Est. Las Nieves || G520 Bosa San Diego Ciclovía,GA520,ffffff,3
+3,0000ff,13002,Est. Calle 100,A305,ffffff,3
+3,0000ff,13005,A680 Las Aguas AM || H680 Isla del Sol AM,HA680,ffffff,3
+3,0000ff,13006,A680 Las Aguas PM || H680 Isla del Sol PM,HA680,ffffff,3
+3,0000ff,13016,Paraíso ||  Patio Bonito,C201,ffffff,3
+3,0000ff,13019,Paraíso ||  Patio Bonito,C201,ffffff,3
+3,0000ff,13020,Paraíso ||  Patio Bonito,C201,ffffff,3
+3,0000ff,13022,A611 Est. Calle 100 || H611 Santo Domingo,HA611,ffffff,3
+3,0000ff,13023,F603 Corabastos || H603 Santo Domingo,HF603,ffffff,3
+3,0000ff,13024,A567 Porciúncula || G567 Parques de Bogotá,GA567,ffffff,3
+3,0000ff,13026,Unicentro ||  Catalina II,192,ffffff,3
+3,0000ff,13028,Unicentro ||  Catalina II Ciclovía,192,ffffff,3
+3,0000ff,13050,Modelia ||  Estacion Av Rojas,17-3,ffffff,3
+3,0000ff,13051,Estacion Av Rojas,17-3,ffffff,3
+3,0000ff,13052,Modelia,17-3,ffffff,3
+3,0000ff,13054,Germania ||  La Magdalena,688,ffffff,3
+3,0000ff,13055,Germania ||  La Magdalena,688,ffffff,3
+3,0000ff,13057,F407 Banderas || F407 La Magdalena,FF407,ffffff,3
+3,0000ff,13058,Chicó Norte ||  Engativá,466,ffffff,3
+3,0000ff,13070,Fontibon Brisas,K329,ffffff,3
+3,0000ff,13086,Metrovivienda,G509,ffffff,3
+3,0000ff,13087,B401 Est Mazurén || F401 Tierra Buena,FB401,ffffff,3
+3,0000ff,13090,Est Mazurén,B401,ffffff,3
+3,0000ff,13091,Tierra Buena,F401,ffffff,3
+3,0000ff,13092,D122 Alkosto KR 68 || C122 Aures II,CD122,ffffff,3
+3,0000ff,13093,D122 Alkosto KR 68 || C122 Aures II Ciclovía,CD122,ffffff,3
+3,0000ff,13094,H817 Est. Nariño || L817 Gaviotas,LH817,ffffff,3
+3,0000ff,13096,A618 Germania || H618 Santo Domingo,HA618,ffffff,3
+3,0000ff,13098,G512 Parques de Bogotá || F512 Portal Américas,GF512,ffffff,3
+3,0000ff,13099,Portal Américas,F512,ffffff,3
+3,0000ff,13102,Parques de Bogotá,G512,ffffff,3
+3,0000ff,13106,Portal Usme,3-3,ffffff,3
+3,0000ff,13108,K646 Puente Aéreo || H646 Paraíso,HK646,ffffff,3
+3,0000ff,13117,Gaviotas,L919,ffffff,3
+3,0000ff,13121,A151 Centro || C151 Tibabuyes,CA151,ffffff,3
+3,0000ff,13122,A151 Centro || C151 Tibabuyes Ciclovía,CA151,ffffff,3
+3,0000ff,13123,A151 Centro || C151 Tibabuyes Ciclovía,CA151,ffffff,3
+3,0000ff,13124,A151 Centro || C151 Tibabuyes Ciclovía,CA151,ffffff,3
+3,0000ff,13132,Suba Tibabuyes,C321,ffffff,3
+3,0000ff,13133,Fontibon Brisas,K321,ffffff,3
+3,0000ff,13135,La Rivera,F453,ffffff,3
+3,0000ff,13138,L155 Gaviotas || C155 Portal 20 de julio,CL155,ffffff,3
+3,0000ff,13139,L155 Gaviotas  || C155 Av 1 de mayo,CL155,ffffff,3
+3,0000ff,13140,Diana Turbay,H131,ffffff,3
+3,0000ff,13141,Bilbao,C131,ffffff,3
+3,0000ff,13142,Diana Turbay Ciclovía,H131,ffffff,3
+3,0000ff,13143,Bilbao Ciclovía,C131,ffffff,3
+3,0000ff,13146,La Estrellita,330,ffffff,3
+3,0000ff,13147,Cerros de Oriente,H322,ffffff,3
+3,0000ff,13148,Fontibon Brisas,K322,ffffff,3
+3,0000ff,13149,Fontibon Brisas Ciclovía,K322,ffffff,3
+3,0000ff,13151,G712 Bosa Estacion || H712 El Uval,HG712,ffffff,3
+3,0000ff,13152,L304 San Cristóbal Sur || K304 Fontibón Recodo,KL304,ffffff,3
+3,0000ff,13153,L304 San Cristóbal Sur || K304 Fontibón Recodo Ciclovía,KL304,ffffff,3
+3,0000ff,13154,Diana T. Cultivos,H439,ffffff,3
+3,0000ff,13155,Tierra Buena,F439,ffffff,3
+3,0000ff,13156,D717 Bonanza || H717 Usme Centro,HD717,ffffff,3
+3,0000ff,13157,Acacias,H327,ffffff,3
+3,0000ff,13158,Puente Grande,K327,ffffff,3
+3,0000ff,13159,Acacias Ciclovía,H327,ffffff,3
+3,0000ff,13164,El Tuno,H308,ffffff,3
+3,0000ff,13165,Puente Grande,K308,ffffff,3
+3,0000ff,13166,El Tuno,H308,ffffff,3
+3,0000ff,13176,L808 La Castaña || L808 Est. Av 1 Mayo,LL808,ffffff,3
+3,0000ff,13177,B647 AC 134 AK 9 || H647 Alpes,HB647,ffffff,3
+3,0000ff,13190,A538 El Retiro || G538 Bosa Centro,GA538,ffffff,3
+3,0000ff,13191,A538 El Retiro || G538 Bosa Centro Ciclovía,GA538,ffffff,3
+3,0000ff,13195,Palermo Sur Ciclovía,T26,ffffff,3
+3,0000ff,13196,Marichuela ||  Portal Usme,3-9,ffffff,3
+3,0000ff,13197,L808 La Castaña,LL808,ffffff,3
+3,0000ff,13200,La Esperanza Sur ||  Portal Usme,3-12,ffffff,3
+3,0000ff,13201,L823 Las Mercedes || L823 Est. Bicentenario,LL823,ffffff,3
+3,0000ff,13202,Fiscala Alta,H530,ffffff,3
+3,0000ff,13203,Metrovivienda,G530,ffffff,3
+3,0000ff,13204,Las Mercedes,L823,ffffff,3
+3,0000ff,13205,Portal Usme,3-12,ffffff,3
+3,0000ff,13206,Esperanza Sur,3-12,ffffff,3
+3,0000ff,13209,Cerros de Oriente,H733,ffffff,3
+3,0000ff,13210,Tierra Buena,F733,ffffff,3
+3,0000ff,13211,El Uval ||  Portal Usme,3-14,ffffff,3
+3,0000ff,13212,Portal Usme,3-14,ffffff,3
+3,0000ff,13213,El Uval,3-14,ffffff,3
+3,0000ff,13215,H735 Uval || H735 Portal Usme,HH735,ffffff,3
+3,0000ff,13216,H735 Portal Usme,HH735,ffffff,3
+3,0000ff,13217,Virrey ||  Portal Usme,3-8,ffffff,3
+3,0000ff,13218,Alfonso Lopez ||  Portal Usme,3-4,ffffff,3
+3,0000ff,13219,Portal Usme,3-4,ffffff,3
+3,0000ff,13220,Alfonso Lopez,3-4,ffffff,3
+3,0000ff,13221,Portal Usme,3-8,ffffff,3
+3,0000ff,13222,Virrey,3-8,ffffff,3
+3,0000ff,13223,Usme Centro,3-10,ffffff,3
+3,0000ff,13224,Chuniza ||  Portal Usme,3-3,ffffff,3
+3,0000ff,13225,Portal Usme,3-3,ffffff,3
+3,0000ff,13227,H729 La Aurora || H729 Portal Usme,HH729,ffffff,3
+3,0000ff,13228,La Fiscala ||  Portal Usme,3-11,ffffff,3
+3,0000ff,13229,Nebraska ||  Portal Usme,3-13,ffffff,3
+3,0000ff,13230,Santa Librada ||  Portal Usme,3-2,ffffff,3
+3,0000ff,13231,Av Caracas ||  Portal Usme,H738,ffffff,3
+3,0000ff,13232,Av Caracas ||  Portal Usme,H738,ffffff,3
+3,0000ff,13233,Portal Usme,H738,ffffff,3
+3,0000ff,13234,Av Caracas,H738,ffffff,3
+3,0000ff,13242,A818 Galerias || L818 Aguas Claras,LA818,ffffff,3
+3,0000ff,13243,Puerta al Llano,TC30,ffffff,3
+3,0000ff,13244,Portal Usme,TC30,ffffff,3
+3,0000ff,13245,Usme Pueblo,3-10,ffffff,3
+3,0000ff,13246,Metrovivienda,G530,ffffff,3
+3,0000ff,13247,Usminia ||  Portal Usme,3-5,ffffff,3
+3,0000ff,13248,Portal Usme,3-5,ffffff,3
+3,0000ff,13249,Usminia,3-5,ffffff,3
+3,0000ff,13252,Metrovivienda,G147,ffffff,3
+3,0000ff,13253,Bilbao,C147,ffffff,3
+3,0000ff,13254,Metrovivienda,G208,ffffff,3
+3,0000ff,13255,Puente de Guadua,D208,ffffff,3
+3,0000ff,13256,Paloquemao,114A,ffffff,3
+3,0000ff,13257,Altos del Zuque,114A,ffffff,3
+3,0000ff,13258,A809 Hsp. San Cristobal || L809 Santa Rita Sur Oriental,LA809,ffffff,3
+3,0000ff,13259,Metrovivienda,G137,ffffff,3
+3,0000ff,13260,Suba Fontanar,C137,ffffff,3
+3,0000ff,13261,K276 CAN || D276 Engativá Centro,DK276,ffffff,3
+3,0000ff,13262,K576 CAN || G576 Porvenir,GK576,ffffff,3
+3,0000ff,13263,F417 Est. Bibl. Tintal  || F417 Tierra Buena,FF417,ffffff,3
+3,0000ff,13281,A306 Centro Andino || K306 Zona Franca,KA306,ffffff,3
+3,0000ff,13282,A306 Centro Andino || K306 Zona Franca Ciclovía,KA306,ffffff,3
+3,0000ff,13283,Centro Andino,A306,ffffff,3
+3,0000ff,13284,Zona Franca,K306,ffffff,3
+3,0000ff,13285,Nueva Delhi,L331,ffffff,3
+3,0000ff,13289,H216 Centro Mayor || D216 Engativá Ciclovía,DH216,ffffff,3
+3,0000ff,13290,L811 Aguas Claras || H811 Restrepo,LH811,ffffff,3
+3,0000ff,13291,L811 Aguas Claras || H811 Restrepo Ciclovía,LH811,ffffff,3
+3,0000ff,13292,H811 Restrepo,LH811,ffffff,3
+3,0000ff,13316,Suba Gaitana ||  Bosa San Diego,599,ffffff,3
+3,0000ff,13328,Terminal Norte ||  Villa Gladys,P49,ffffff,3
+3,0000ff,13329,Terminal Norte,E44,ffffff,3
+3,0000ff,13331,Fontibón Centro ||  Portal Eldorado,16-9,ffffff,3
+3,0000ff,13332,Portal Eldorado,16-9,ffffff,3
+3,0000ff,13333,Fontibón Centro,16-9,ffffff,3
+3,0000ff,13334,Villemar ||  Portal Eldorado,16-10,ffffff,3
+3,0000ff,13335,Portal Eldorado,16-10,ffffff,3
+3,0000ff,13336,Villemar,16-10,ffffff,3
+3,0000ff,13342,Pinares,P7,ffffff,3
+3,0000ff,13343,Belén ||  Portal El Dorado,16-12,ffffff,3
+3,0000ff,13354,Portal El Dorado,16-12,ffffff,3
+3,0000ff,13355,Belén,16-12,ffffff,3
+3,0000ff,13359,San Pablo Jericó ||  Portal El Dorado,K337,ffffff,3
+3,0000ff,13360,Portal El Dorado,K337,ffffff,3
+3,0000ff,13361,San Pablo Jericó,K337,ffffff,3
+3,0000ff,13368,Galerías ||  Rincón de Venecia,97,ffffff,3
+3,0000ff,13370,Galerías ||  Rincón de Venecia Ciclovía,97,ffffff,3
+3,0000ff,13374,Villa Gladys,D906,ffffff,3
+3,0000ff,13375,B167 Chico || C167 Villa Gloria,CB167,ffffff,3
+3,0000ff,13378,L219 La Roca || D219 Engativá Centro,DL219,ffffff,3
+3,0000ff,13379,L219 La Roca || D219 Engativá Centro Ciclovía,DL219,ffffff,3
+3,0000ff,13380,K505 Corferias || G505 Bosa San Diego,GK505,ffffff,3
+3,0000ff,13381,K505 Corferias || G505 Bosa San Diego Ciclovía,GK505,ffffff,3
+3,0000ff,13406,Villa  Amalia ||   Portal Eldorado,16-5,ffffff,3
+3,0000ff,13407,B020 Chicó Norte || A020 Estación La Castellana,AB020,ffffff,3
+3,0000ff,13408,A319 Centro Andino || K319 Fontibon Brisas,KA319,ffffff,3
+3,0000ff,13409,A319 Centro Andino || K319 Fontibon Brisas Ciclovía,KA319,ffffff,3
+3,0000ff,13410,Suba Compartir,C323,ffffff,3
+3,0000ff,13411,El Recodo,K323,ffffff,3
+3,0000ff,13412,Germania,A127,ffffff,3
+3,0000ff,13413,Fontanar del Rio,C127,ffffff,3
+3,0000ff,13414,Moralba,L312,ffffff,3
+3,0000ff,13415,Fontibon Brisas,K312,ffffff,3
+3,0000ff,13445,A587 Teusaquillo || G587 Parques de Bogotá,GA587,ffffff,3
+3,0000ff,13447,A900 Est. Polo || B900 La Estrellita,BA900,ffffff,3
+3,0000ff,13450,A516 Chapinero || G516 Portal Sur,GA516,ffffff,3
+3,0000ff,13451,A821 Est. Universidades || L821 Est. Bicentenario,LA821,ffffff,3
+3,0000ff,13473,San Andrés ||  Portal Suba,11-2,ffffff,3
+3,0000ff,13477,A541 Chapinero || G541 Bosa Centro,GA541,ffffff,3
+3,0000ff,13478,Villa María ||  Portal Suba,11-3,ffffff,3
+3,0000ff,13489,F918 La Rivera || B918 Terminal Norte,BF918,ffffff,3
+3,0000ff,13490,K502 Aeropuerto  || G502 Villa del Río,GK502,ffffff,3
+3,0000ff,13491,A506 Galerías || G506 Catalina II,GA506,ffffff,3
+3,0000ff,13496,A541 Chapinero || G541 Bosa Centro Ciclovía,GA541,ffffff,3
+3,0000ff,13507,Aures ||  Portal Suba,11-4,ffffff,3
+3,0000ff,13508,Avenida Cali ||  Portal Suba,11-5,ffffff,3
+3,0000ff,13509,Las Mercedes ||  Portal Suba,11-6,ffffff,3
+3,0000ff,13510,Portal Suba,11-6,ffffff,3
+3,0000ff,13511,Las Mercedes,11-6,ffffff,3
+3,0000ff,13512,Pinar ||  Portal Suba,11-7,ffffff,3
+3,0000ff,13513,Pinar,11-7,ffffff,3
+3,0000ff,13514,B162 San Cristóbal Norte || C162 Villa Gloria,CB162,ffffff,3
+3,0000ff,13515,La Gaitana ||  Portal Suba,11-8,ffffff,3
+3,0000ff,13516,El Uval,E44,ffffff,3
+3,0000ff,13517,Lisboa ||  Portal Suba,11-9,ffffff,3
+3,0000ff,13518,El Uval Ciclovía,E44,ffffff,3
+3,0000ff,13519,Bilbao ||  Portal Suba,11-10,ffffff,3
+3,0000ff,13520,Bilbao ||  Portal Suba,11-10,ffffff,3
+3,0000ff,13521,Suba Compartir ||  Portal Suba,C104,ffffff,3
+3,0000ff,13526,A601 Chapinero || H601 Perdomo,HA601,ffffff,3
+3,0000ff,13527,A601 Germania || H601 Perdomo,HA601,ffffff,3
+3,0000ff,13540,A506 Galerías || G506 Catalina II Ciclovía,GA506,ffffff,3
+3,0000ff,13579,D904 Pontevedra || B904 La Estrellita,BD904,ffffff,3
+3,0000ff,13582,G514 Bosa San José || G514 Portal Sur,GG514,ffffff,3
+3,0000ff,13583,G524 Parques de Bogota || G524 Portal Sur,GG524,ffffff,3
+3,0000ff,13584,Portal Sur,G524,ffffff,3
+3,0000ff,13585,Parques de Bogota,G524,ffffff,3
+3,0000ff,13592,Santo Domingo ||  Portal Sur,H640,ffffff,3
+3,0000ff,13593,Santo Domingo ||  Portal Sur,H641,ffffff,3
+3,0000ff,13672,Perdomo ||  Portal Sur,10-6,ffffff,3
+3,0000ff,13676,H728 Danubio || H728 Molinos,HH728,ffffff,3
+3,0000ff,13678,B167 Chico || C167 Villa Gloria Ciclovía,CB167,ffffff,3
+3,0000ff,13720,Nueva Roma ||  Portal Sur,TC14,ffffff,3
+3,0000ff,13726,Chicó Calle 100 ||  San Joaquín,T12,ffffff,3
+3,0000ff,13727,Chicó Calle 100 ||  San Joaquín Ciclovía,T12,ffffff,3
+3,0000ff,13735,Toberín ||  Metrovivienda,Z8,ffffff,3
+3,0000ff,13739,Fontibón Refugio,K916,ffffff,3
+3,0000ff,13741,Villa Cindy ||  Hsp. San Blas Ciclovía,T13,ffffff,3
+3,0000ff,13742,Villa Cindy ||  Hsp. San Blas Ciclovía,T13,ffffff,3
+3,0000ff,13743,Terminal Norte,B919,ffffff,3
+3,0000ff,13744,Terminal Norte Ciclovía,B919,ffffff,3
+3,0000ff,13745,Terminal Norte,B919,ffffff,3
+3,0000ff,13748,B109 Cantón Norte || C109 Tibabuyes,CB109,ffffff,3
+3,0000ff,13749,Cantón Norte ||  Corpas,E26B,ffffff,3
+3,0000ff,13750,Cantón Norte ||  Suba Corpas,T21,ffffff,3
+3,0000ff,13751,Cantón Norte ||  Suba Corpas Ciclovía,T21,ffffff,3
+3,0000ff,13765,A129 Germania || C129 Bilbao,CA129,ffffff,3
+3,0000ff,13776,A947 Campín || B947 Arrayanes,BA947,ffffff,3
+3,0000ff,13778,K903 Aeropuerto || B903 Terminal Norte,BK903,ffffff,3
+3,0000ff,13781,Fatima ||  General Santander,12-1,ffffff,3
+3,0000ff,13784,La Estancia ||  Portal Eldorado,16-7,ffffff,3
+3,0000ff,13785,Portal Eldorado,16-7,ffffff,3
+3,0000ff,13786,La Estancia,16-7,ffffff,3
+3,0000ff,13793,Puente Grande ||  Portal Eldorado,K300,ffffff,3
+3,0000ff,13794,Portal Eldorado,K300,ffffff,3
+3,0000ff,13795,Portal  Eldorado,K300,ffffff,3
+3,0000ff,13796,El Refugio ||  Portal ElDorado,K338,ffffff,3
+3,0000ff,13809,Est. Juan Pablo ll ||  R. Mochuelo,H638,ffffff,3
+3,0000ff,13831,B647 AC 134 AK 9 || H647 Alpes Ciclovía,HB647,ffffff,3
+3,0000ff,13841,F414 Est. Patio Bonito || F414 Villa Alexandra,FF414,ffffff,3
+3,0000ff,13842,Mirandela ||  Engativá,402,ffffff,3
+3,0000ff,13843,B237 Unicentro || D237 Engativá Centro,BD237,ffffff,3
+3,0000ff,13844,Calle 153 ||  Bosa San José,634,ffffff,3
+3,0000ff,13845,B929 San José de Bavaria || B929 Portal Norte,BB929,ffffff,3
+3,0000ff,13846,H633 General Santander || H633 Acapulco,HH633,ffffff,3
+3,0000ff,13848,B217 Unicentro || D217 Sabana del Dorado,DB217,ffffff,3
+3,0000ff,13849,Villa Cindy ||  Hsp. San Blas,T13,ffffff,3
+3,0000ff,13850,Villa Cindy ||  Hsp. San Blas Ciclovía,T13,ffffff,3
+3,0000ff,13851,A214 Parkway || D214 Bachué,DA214,ffffff,3
+3,0000ff,13852,A214 Parkway || D214 Bachué Ciclovía,DA214,ffffff,3
+3,0000ff,13853,L723 Portal 20 de Julio || H723 Usme Centro,HL723,ffffff,3
+3,0000ff,13856,A947 Campín || B947 Arrayanes Ciclovía,BA947,ffffff,3
+3,0000ff,13863,L205 Lomas || D205 Bachué,DL205,ffffff,3
+3,0000ff,13864,L205 Lomas || D205 Bachué Ciclovía,DL205,ffffff,3
+3,0000ff,13866,Tierra Buena Ciclovía,F404,ffffff,3
+3,0000ff,13867,El Uval,H318,ffffff,3
+3,0000ff,13868,El Dorado Laches,L325,ffffff,3
+3,0000ff,13869,Fontibón Brisas,K314,ffffff,3
+3,0000ff,13870,Fontibón Brisas,K331,ffffff,3
+3,0000ff,13873,A324 La Perseverancia || K324 Fontibon Brisas,KA324,ffffff,3
+3,0000ff,13877,Fontibon Brisas,K329,ffffff,3
+3,0000ff,13881,Suba Tibabuyes,C321,ffffff,3
+3,0000ff,13887,A319 Centro Andino || K319 Fontibon Brisas,KA319,ffffff,3
+3,0000ff,13888,Fontibon Brisas,K322,ffffff,3
+3,0000ff,13899,Museo Nacional ||  Gaviotas,T43A,ffffff,3
+3,0000ff,13900,Museo Nacional ||  Gaviotas Ciclovía,T43A,ffffff,3
+3,0000ff,13901,Suba Lisboa,C315,ffffff,3
+3,0000ff,13903,Juan Rey,139,ffffff,3
+3,0000ff,13904,Bosa San Jose,139,ffffff,3
+3,0000ff,13906,Consuelo ||  Palmitas,7,ffffff,3
+3,0000ff,13907,Consuelo ||  Palmitas,7,ffffff,3
+3,0000ff,13908,Consuelo ||  Palmitas,7,ffffff,3
+3,0000ff,13910,K903 Aeropuerto || B903 Terminal Norte Ciclovía,BK903,ffffff,3
+3,0000ff,13911,Fontibón Refugio,K916,ffffff,3
+3,0000ff,13912,Balmoral Norte,B916,ffffff,3
+3,0000ff,13913,Fontibón Brisas,K810,ffffff,3
+3,0000ff,13914,El Refugio,K707,ffffff,3
+3,0000ff,13915,El Uval,H707,ffffff,3
+3,0000ff,13916,A336 Germania || K336 Puente Grande-HB,KA336,ffffff,3
+3,0000ff,13920,Unicentro,B161,ffffff,3
+3,0000ff,13921,Villa Gloria,C161,ffffff,3
+3,0000ff,13922,Villa Gloria Ciclovía,C161,ffffff,3
+3,0000ff,13923,Verbenal,661,ffffff,3
+3,0000ff,13924,Península,661,ffffff,3
+3,0000ff,13925,Peninsula Ciclovía,661,ffffff,3
+3,0000ff,13927,Potosí,T25,ffffff,3
+3,0000ff,13928,Terminal Norte,T25,ffffff,3
+3,0000ff,13929,Potosí Ciclovía,T25,ffffff,3
+3,0000ff,13930,Terminal Norte Ciclovía,T25,ffffff,3
+3,0000ff,13931,Potosí,T25,ffffff,3
+3,0000ff,13932,Terminal Norte,T25,ffffff,3
+3,0000ff,13933,H739 Danubio || H739 Estación Danubio,HH739,ffffff,3
+3,0000ff,13934,Usme Centro,H907,ffffff,3
+3,0000ff,13935,Terminal Norte,B907,ffffff,3
+3,0000ff,13936,Usme Centro Ciclovía,H907,ffffff,3
+3,0000ff,13937,Terminal Norte Ciclovía,B907,ffffff,3
+3,0000ff,13947,A617 Centro || H617 Perdomo,HA617,ffffff,3
+3,0000ff,13948,A617 Centro || H617 Perdomo Ciclovía,HA617,ffffff,3
+3,0000ff,13950,L636 San Blas II || H636 Rincón de Venecia,HL636,ffffff,3
+3,0000ff,13952,Metrovivienda,G902,ffffff,3
+3,0000ff,13953,Metrovivienda,G902,ffffff,3
+3,0000ff,13954,B902 Calle 170 || G902 Metrovivienda,BG902,ffffff,3
+3,0000ff,13955,Montevideo ||  Terminal Norte,Z4B,ffffff,3
+3,0000ff,13956,Montevideo ||   Terminal Norte Ciclovía,Z4B,ffffff,3
+3,0000ff,13958,Metrovivienda,T62,ffffff,3
+3,0000ff,13960,CasaBlanca,T62,ffffff,3
+3,0000ff,13961,CasaBlanca Ciclovía,T62,ffffff,3
+3,0000ff,13962,Horacio Orjuela,L613,ffffff,3
+3,0000ff,13963,Perdomo,H613,ffffff,3
+3,0000ff,13966,Palermo ||  Bosa San José,731,ffffff,3
+3,0000ff,13968,Porciúncula ||  Bosa San José,91,ffffff,3
+3,0000ff,13970,A547 Centro || G547 Bosa San Diego,GA547,ffffff,3
+3,0000ff,13971,La Roca ||  Parques De Bogotá,C701,ffffff,3
+3,0000ff,13973,Suba Corpas  ||  Bosa San Diego,94,ffffff,3
+3,0000ff,13975,Bicentenario ||  Bosa San José,580,ffffff,3
+3,0000ff,13976,San Pablo Jericó ||  Portal El Dorado,K337,ffffff,3
+3,0000ff,13977,La Felicidad ||  Est. Av. Rojas,K301,ffffff,3
+3,0000ff,13978,Est. Av. Rojas,K301,ffffff,3
+3,0000ff,13986,L312 Est. Av. 1 Mayo ||  L312 H. Orjuela,LL312,ffffff,3
+3,0000ff,13987,Unicentro ||  Arabia,260,ffffff,3
+3,0000ff,13988,B608 Calle 134 || H608 Arabia,HB608,ffffff,3
+3,0000ff,13989,Calle 222,T163,ffffff,3
+3,0000ff,13990,Calle 197,T163,ffffff,3
+3,0000ff,13994,Moralba,L312,ffffff,3
+3,0000ff,13995,Fontibon Brisas,K312,ffffff,3
+3,0000ff,13996,Fontibon Brisas,K312,ffffff,3
+3,0000ff,13997,Portal El Dorado,K337,ffffff,3
+3,0000ff,14001,A103 Est. Calle 76 || C103 Portales del Norte,CA103,ffffff,3
+3,0000ff,14002,A103 Est. Calle 76 || C103 Portales del Norte Ciclovía,CA103,ffffff,3
+3,0000ff,14003,Suba Corpas,C157,ffffff,3
+3,0000ff,14004,B608 Calle 134 || H608 Arabia Ciclovía,HB608,ffffff,3
+3,0000ff,14005,El Recreo,G157,ffffff,3
+3,0000ff,14006,C612 Villa María || H612 San Joaquín,HC612,ffffff,3
+3,0000ff,14007,K606 Salitre || H606 San Joaquín,HK606,ffffff,3
+3,0000ff,14013,Bosa Santa Fé ||  Arabia,P44,ffffff,3
+3,0000ff,14014,A814 Porciúncula || L814 Horacio Orjuela,LA814,ffffff,3
+3,0000ff,14015,L331 La Victoria ||  L331 Est. Av. 1 Mayo,LL331,ffffff,3
+3,0000ff,14017,A814 Porciúncula || L814 Horacio Orjuela Ciclovía,LA814,ffffff,3
+3,0000ff,14018,A814 Porciúncula || L814 Horacio Orjuela Festivo,LA814,ffffff,3
+3,0000ff,14019,A814 Porciúncula || L814 Horacio Orjuela Ciclovía,LA814,ffffff,3
+3,0000ff,14023,Diana Turbay,H408,ffffff,3
+3,0000ff,14024,Tierra Buena,F408,ffffff,3
+3,0000ff,14025,K812 Terminal Salitre || L812 Villa del cerro,LK812,ffffff,3
+3,0000ff,14026,K812 Terminal Salitre || L812 Villa del Cerro Ciclovía,LK812,ffffff,3
+3,0000ff,14027,Diana Turbay,H529,ffffff,3
+3,0000ff,14028,Porvenir,G529,ffffff,3
+3,0000ff,14029,La Riviera,F718,ffffff,3
+3,0000ff,14030,Usme Centro,H718,ffffff,3
+3,0000ff,14031,H726 Est. General Santander || H726 Bolonia,HH726,ffffff,3
+3,0000ff,14035,H719 Vereda el Hato || H719 Usme Centro,HH719,ffffff,3
+3,0000ff,14036,C705 Est. Suba CL 100 || H705 El Uval,HC705,ffffff,3
+3,0000ff,14037,C705 Est. Suba CL 100 || H705 El Uval Ciclovía,HC705,ffffff,3
+3,0000ff,14038,K715 Corferias || H715 El Uval,HK715,ffffff,3
+3,0000ff,14039,K715 Corferias || H715 El Uval Ciclovía,HK715,ffffff,3
+3,0000ff,14064,H604 Santo Domingo || H604 Est. General Santander,HH604,ffffff,3
+3,0000ff,14068,A411 Paloquemao || F411 Camelia,FA411,ffffff,3
+3,0000ff,14069,Germania ||  Las Acacias,143,ffffff,3
+3,0000ff,14070,Germania ||  Las Acacias Ciclovía,143,ffffff,3
+3,0000ff,14071,A610 Chicó Norte || H610 Paraíso,HA610,ffffff,3
+3,0000ff,14072,A642 Porciúncula || H642 General Santander,HA642,ffffff,3
+3,0000ff,14105,Molinos ||  Metrovivienda,786,ffffff,3
+3,0000ff,14109,Alban Carbonell ||  Portal Sur,10-3,ffffff,3
+3,0000ff,14110,Porta Sur,10-3,ffffff,3
+3,0000ff,14111,Bosa Laureles,10-4,ffffff,3
+3,0000ff,14112,Bosa Laureles,10-4,ffffff,3
+3,0000ff,14113,Alban Carbonell,10-3,ffffff,3
+3,0000ff,14114,Portal Sur,10-4,ffffff,3
+3,0000ff,14115,Bosa Laureles,10-4,ffffff,3
+3,0000ff,14117,A532 Chapinero Central || G532 Metrovivienda,GA532,ffffff,3
+3,0000ff,14118,Fiscala Alta,H453,ffffff,3
+3,0000ff,14119,Montevideo,K724,ffffff,3
+3,0000ff,14120,Ciudadela Usme,H724,ffffff,3
+3,0000ff,14121,Ciudadela Usme Ciclovía,H724,ffffff,3
+3,0000ff,14125,K635 Montevideo || H635 Arborizadora Alta,HK635,ffffff,3
+3,0000ff,14128,B631 Avenida Calle 134 Carrera 9 || H631 Paraíso,HB631,ffffff,3
+3,0000ff,14129,Zona Franca ||  Portal Eldorado,16-8,ffffff,3
+3,0000ff,14130,Portal Eldorado,16-8,ffffff,3
+3,0000ff,14131,Zona Franca,16-8,ffffff,3
+3,0000ff,14132,Mirandela ||  Villa Gladys,442,ffffff,3
+3,0000ff,14133,Toberín,B906,ffffff,3
+3,0000ff,14134,A427 Centro Andino || F427 Calandaima,FA427,ffffff,3
+3,0000ff,14135,A427 Centro Andino || F427 Calandaima Ciclovía,FA427,ffffff,3
+3,0000ff,14136,K905 Puente Aéreo || B905 Serrezuela,BK905,ffffff,3
+3,0000ff,14137,K627 Salitre || H627 Alpes,HK627,ffffff,3
+3,0000ff,14139,Gaviotas ||  Metrovivienda,111,ffffff,3
+3,0000ff,14145,Fontibón Brisas,K331,ffffff,3
+3,0000ff,14147,Diana Turbay,577,ffffff,3
+3,0000ff,14151,A643 Paloquemao || H643 San Joaquín,HA643,ffffff,3
+3,0000ff,14152,Perdomo,T163,ffffff,3
+3,0000ff,14153,Perdomo,T163,ffffff,3
+3,0000ff,14154,A507 Chapinero || G507 Metrovivienda,GA507,ffffff,3
+3,0000ff,14155,Bilbao,C156,ffffff,3
+3,0000ff,14156,Chicó ||  Metrovivienda,593,ffffff,3
+3,0000ff,14157,Chicó ||  Metrovivienda Ciclovía,593,ffffff,3
+3,0000ff,14158,Chicó Norte ||  Engativá Ciclovía,466,ffffff,3
+3,0000ff,14159,Bolonia Usme,614,ffffff,3
+3,0000ff,14160,Zona Industrial Montevideo,614,ffffff,3
+3,0000ff,14161,Marly ||  El Recreo,579,ffffff,3
+3,0000ff,14162,Marly ||  El Recreo Ciclovía,579,ffffff,3
+3,0000ff,14163,Porciúncula ||  Metrovivienda,166,ffffff,3
+3,0000ff,14166,F426 Galán || A426 Estación Comuneros,FA426,ffffff,3
+3,0000ff,14167,Estación Comuneros,A426,ffffff,3
+3,0000ff,14168,Galán,F426,ffffff,3
+3,0000ff,14172,Verbenal,661,ffffff,3
+3,0000ff,14173,Terminal Norte,E44,ffffff,3
+3,0000ff,14176,F603 Corabastos || H603 Santo Domingo,HF603,ffffff,3
+3,0000ff,14187,G536 Est. SENA || G536 Est. Santa Isabel,GG536,ffffff,3
+3,0000ff,14188,G536 Est. SENA || G536 Est. Santa Isabel Ciclovía,GG536,ffffff,3
+3,0000ff,14194,Suba Gaitana,C155,ffffff,3
+3,0000ff,14196,Nebraska ||  Portal Usme,3-13,ffffff,3
+3,0000ff,14203,La Victoria,L331,ffffff,3
+4,0000ff,13838,Br. La Liberia,B926,ffffff,3
+4,0000ff,13839,Estación Mazurén,B926,ffffff,3
+4,0000ff,14008,Germania  ||  Est. Terminal Norte,18-3,ffffff,3
+4,0000ff,14009,Germania ||  Est. Terminal Norte Ciclovía,18-3,ffffff,3
+4,0000ff,14010,Germania ||  Est. Terminal Norte Ciclovía,18-3,ffffff,3
+4,0000ff,14011,Germania ||  Est. Terminal Norte Ciclovía,18-3,ffffff,3
+4,0000ff,14012,Germania ||  Est. Terminal Norte,18-3,ffffff,3
+5,0000ff,10753,Cerro Norte ||  AK 7 CL 163,18-9,ffffff,3
+5,0000ff,11518,San Cristóbal Norte ||  Soratama,18-7,ffffff,3
+5,0000ff,12523,Unicentro ||  Unicerros,18-11,ffffff,3
+5,0000ff,12524,Unicentro ||  Unicerros,18-11,ffffff,3
+6,00ff00,11488,K86 Aeropuerto El Dorado || K86 Portal Eldorado Ciclovía,M86-K86,ffffff,3
+6,00ff00,12771,P85 AV 68 Calle 9 || M85 Museo Nacional,P85-M85,ffffff,3
+6,00ff00,12772,P85 AV 68 Calle 9 || M85 Museo Nacional Ciclovía,P85-M85,ffffff,3
+6,00ff00,12773,P85 AV 68 Calle 9 || M85 Museo Nacional,P85-M85,ffffff,3
+6,00ff00,13027,Aeropuerto ||  Portal ElDorado,K86,ffffff,3
+6,00ff00,13040,Aeropuerto ||  Portal ElDorado,K86,ffffff,3
+6,00ff00,13167,Pradera,F63,ffffff,3
+6,00ff00,13168,Tibanica,Z63,ffffff,3
+6,00ff00,13179,M86 KR 7 CLL 107A || K86 Portal ElDorado,MK86,ffffff,3
+6,00ff00,13780,Portal 20 de Julio,L81,ffffff,3
+6,00ff00,13789,F63 Pradera || Z63 Tibanica,FZ63,ffffff,3
+6,00ff00,13804,Portal 20 de Julio Ciclovía,L81,ffffff,3
+6,00ff00,13806,Portal 20 de Julio,L81,ffffff,3
+6,00ff00,13821,KR 7 CLL 107A || K86 Portal ElDorado Ciclovía,M86,ffffff,3
+6,00ff00,13822,KR 7 CLL 107A || K86 Portal ElDorado Ciclovía,M86,ffffff,3
+6,00ff00,13825,M82 CLL134 KR 7 || L82 Portal 20 de Julio Ciclovía,M82-L82,ffffff,3
+6,00ff00,13827,CLL134 KR 7 || L82 Portal 20 de Julio Ciclovía,M82,ffffff,3
+6,00ff00,13833,M82 CLL134 KR 7 || L82  Portal 20 de Julio,ML82,ffffff,3
+6,00ff00,13939,AV CL80 KR114,D81,ffffff,3
+6,00ff00,14032,CLL134 KR 7,M82,ffffff,3
+6,00ff00,14034,M84 KR 7 CLL 72 || C84 Av. Suba K114 D,MC84,ffffff,3
+6,00ff00,14065,M86 KR 7 CLL 107A || K86  Portal ElDorado,MK86,ffffff,3
+6,00ff00,14066,KR 7 CLL 107A,M86,ffffff,3
+6,00ff00,14083,AV CL80 KR114 Ciclovía,D81,ffffff,3
+6,00ff00,14084,AV CL80 KR114,D81,ffffff,3
+6,00ff00,14099,CLL134 KR 7 || L82 Portal 20 de Julio,M82,ffffff,3
+6,00ff00,14100,CLL134 KR 7 || L82 Portal 20 de Julio Ciclovía,M82,ffffff,3
+6,00ff00,14101,CLL134 KR 7,M82,ffffff,3
+6,00ff00,14102,KR 7 CLL 107A || K86 Portal ElDorado,M86,ffffff,3
+6,00ff00,14103,KR 7 CLL 107A || K86 Portal ElDorado Ciclovía,M86,ffffff,3
+6,00ff00,14104,M86 KR 7 CLL 107A || K86 Portal ElDorado,MK86,ffffff,3
+7,e30613,C_1,Tunal || Mirador del Paraiso,CABLE,ffffff,6
